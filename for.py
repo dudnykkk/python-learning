@@ -607,24 +607,4 @@
 # sum_first_last = first_digit + last_digit
 # print(l, m, p, a, sum_first_last, sep="\n")
 
-
-num = int(input())
-
-l = 0  # кол-во цифр
-m = 0  # сумма цифр
-p = 1  # произведение
-last_digit = num % 10
-
-while num > 0:
-    digit = num % 10
-    
-    l = l + 1
-    m = m + digit
-    p = p * digit
-    a = m / l
-    
-    first_digit = digit
-    num = num // 10
-
-sum_first_last = first_digit + last_digit
-print(m, l, p, a, first_digit, sum_first_last, sep="\n")
+print("повтор + ютуб")
