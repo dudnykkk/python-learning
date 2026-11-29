@@ -607,4 +607,57 @@
 # sum_first_last = first_digit + last_digit
 # print(l, m, p, a, sum_first_last, sep="\n")
 
-print("повтор + ютуб")
+
+# num = int(input())            ПОИСК ВТОРОЙ ЦИФРЫ
+# summary = len(str(num))
+# second = (num // 10 ** (summary - 2)) % 10
+# print(second)
+
+# n = int(input())
+# last_digit = n % 10
+
+# while n >= 0:
+#     count_digit = n % 10
+
+#     if count_digit != last_digit:
+#         print("YES")
+#     else:
+#         ("NO")
+
+# #         # for i in range(sum)
+
+# n = input()
+# x = int(max(n))
+# m = int(min(n))
+# if x == m:
+#     print("YES")
+# else:
+#     print("NO")
+
+
+# num = int(input())
+# n = len(str(num))
+# x = num // 10 ** (n - 1)
+# while x > 
+
+# n = int(input())
+# flag = True
+# while n > 10:
+#     last_digit = n % 10
+#     predlast_digit = n % 100 // 10
+
+#     if last_digit > predlast_digit:
+#         flag = False
+#         break
+#     n //= 10
+# if flag:
+#     print("YES")
+# else:
+#     print("NO")
+
+num = 3281
+while num != 0:
+    print(num % 10, end='')
+    num //= 100
+    if num != 0:
+        continue
