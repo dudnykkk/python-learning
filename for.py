@@ -661,3 +661,6 @@ while num != 0:
     num //= 100
     if num != 0:
         continue
+
+
+print("Повтор")
