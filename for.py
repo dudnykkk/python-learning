@@ -655,19 +655,32 @@
 # else:
 #     print("NO")
 
-num = 3281
-while num != 0:
-    print(num % 10, end='')
-    num //= 100
-    if num != 0:
+# num = 3281
+# while num != 0:
+#     print(num % 10, end='')
+#     num //= 100
+#     if num != 0:
+#         continue
+
+
+# print("Повтор")
+
+# print("повтор")
+
+# for i in range(10):
+#     print(i, end='*')
+#     if i > 6:
+#         break
+
+# i = 100
+# while i > 0:
+#     if i == 40:
+#         break
+#     print(i, end='*')
+#     i -= 20
+n = 10
+while n > 0:
+    n -= 1
+    if n == 2:
         continue
-
-
-print("Повтор")
-
-print("повтор")
-
-for i in range(10):
-    print(i, end='*')
-    if i > 6:
-        break
+    print(n, end='*')
