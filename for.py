@@ -678,9 +678,23 @@
 #         break
 #     print(i, end='*')
 #     i -= 20
-n = 10
-while n > 0:
-    n -= 1
-    if n == 2:
-        continue
-    print(n, end='*')
+# n = 10
+# while n > 0:
+#     n -= 1
+#     if n == 2:
+#         continue
+#     print(n, end='*')
+
+num = int(input())
+flag = True
+
+for i in range(2, num // 2 + 1):
+    if num % i == 0:
+        flag = False
+
+if num == 1:
+    print('Число равно 1')
+elif flag == True:
+    print('Число простое')
+else:
+    print('Число составное')
