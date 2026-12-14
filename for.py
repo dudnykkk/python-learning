@@ -685,16 +685,39 @@
 #         continue
 #     print(n, end='*')
 
-num = int(input())
-flag = True
+# num = int(input())
+# flag = True
 
-for i in range(2, num // 2 + 1):
-    if num % i == 0:
-        flag = False
+# for i in range(2, num // 2 + 1):
+#     if num % i == 0:
+#         flag = False
 
-if num == 1:
-    print('Число равно 1')
-elif flag == True:
-    print('Число простое')
-else:
-    print('Число составное')
+# if num == 1:
+#     print('Число равно 1')
+# elif flag == True:
+#     print('Число простое')
+# else:
+#     print('Число составное')
+
+# while True:
+#     answer = input()
+#     if answer == "Python":
+#         print("ok")
+#         break
+#     else:
+#         print("NO")
+
+# n = int(input())
+# product = 1
+# while n >= 1:
+#     digit = n % 10
+#     product = product * digit
+#     n //= 10
+# print(product)
+
+
+n = int(input())
+
+while n >= 10:
+    n //= 10
+print(n)
