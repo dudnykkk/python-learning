@@ -716,8 +716,28 @@
 # print(product)
 
 
-n = int(input())
+# n = int(input())
 
-while n >= 10:
-    n //= 10
-print(n)
+# while n >= 10:
+#     n //= 10
+
+# print(n)
+
+# s = 0
+# for _ in range(7):
+#     n = int(input())
+#     if n % 2 == 0:
+#         s = s + n
+# print(s)
+
+
+n = int(input())
+max_digit = 0
+
+while n > 0:
+    digit = n % 10
+    if digit % 3 == 0 and digit > max_digit:
+        max_digit = digit
+        
+    n = n // 10
+print(max_digit)
