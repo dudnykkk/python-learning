@@ -731,13 +731,73 @@
 # print(s)
 
 
-n = int(input())
-max_digit = 0
+# n = int(input())
+# max_digit = -1
 
-while n > 0:
-    digit = n % 10
-    if digit % 3 == 0 and digit > max_digit:
-        max_digit = digit
-        
-    n = n // 10
-print(max_digit)
+# while n > 0:
+#     digit = n % 10
+#     if digit % 3 == 0 and digit > max_digit:
+#         max_digit = digit
+#     n //= 10
+
+# if max_digit == -1:
+#     print("NO")
+# else:
+#     print(max_digit)
+
+# s = input()       
+
+# while len(s) < 10:
+#     if len(s) % 4 == 0:
+#         s = s + 'x'
+#     elif len(s) % 5 == 0:
+#         s = s + 'y'
+#     else:
+#         s = 'z' + s
+
+# s = '@' + s
+# print(s)
+
+
+# num = int(input())
+# cnt = 0
+# total = 0
+# while num % 100 >= 11:
+#     if len(str(num)) > 7:
+#         cnt += 1
+#     total += 1
+#     num = int(input())
+
+# print(cnt, '/', total, sep='')
+
+# num = int(input())
+# print(num % 100)
+
+# num = int(input())
+# cnt = 0
+# total = 1
+# while num % 100 != 11:
+#     total += 1
+#     if len(str(num)) > 7:
+#         cnt += 1
+#     num = int(input())
+# print(cnt, '/', total, sep="")
+
+
+
+
+mx = -10**(6)
+s = 0
+for i in range(10):
+    x = int(input())
+    if x < 0:
+        s += x
+        if x > mx:
+            mx = x
+if s == 0:
+    print("NO")
+else:
+    print(s)
+    print(mx)
+
+
