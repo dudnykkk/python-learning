@@ -786,18 +786,32 @@
 
 
 
-mx = -10**(6)
-s = 0
-for i in range(10):
-    x = int(input())
-    if x < 0:
-        s += x
-        if x > mx:
-            mx = x
-if s == 0:
-    print("NO")
-else:
-    print(s)
-    print(mx)
+# mx = -10**(6)
+# s = 0
+# for i in range(10):
+#     x = int(input())
+#     if x < 0:
+#         s += x
+#         if x > mx:
+#             mx = x
+# if s == 0:
+#     print("NO")
+# else:
+#     print(s)
+#     print(mx)
 
+
+# x = int(input())
+# a = 0
+# b = 1
+# while x > 0:
+#     a = a + 1
+#     b = b * (x % 10)
+#     x = x // 10
+# print(b)
+
+for i in range(2):
+    print(i, end='*')
+    for j in range(2):
+        print('/', end='+')
 
