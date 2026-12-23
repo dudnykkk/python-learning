@@ -810,8 +810,18 @@
 #     x = x // 10
 # print(b)
 
+# for i in range(2):
+#     print(i, end='*')
+#     for j in range(2):
+#         print('/', end='+')
+
+
 for i in range(2):
-    print(i, end='*')
     for j in range(2):
-        print('/', end='+')
+        print('*', end='#')
+
+    for k in range(3):
+        print('%', end='&')
+
+    print()
 
